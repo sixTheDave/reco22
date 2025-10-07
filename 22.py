@@ -25,7 +25,7 @@ def derive_eth_address(mnemonic):
     bip32_key = bip32.get_privkey_from_path("m/44'/60'/0'/0/0")
 
     # Get the Ethereum address (public key converted to address)
-    account = Account.privateKeyToAccount(bip32_key)
+    account = Account.from_key(bip32_key)
     return account.address
 
 def main():
